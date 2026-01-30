@@ -1,6 +1,7 @@
 /data_root
 /reports
 /Result
+/Result_12
 
 test_greedy_split.py
 math.py
