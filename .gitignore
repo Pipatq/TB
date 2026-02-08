@@ -9,3 +9,5 @@ train_resnet_460-fivefold.ipynb
 fivefold_cv_correct_implementation.py
 tb_spectrogram_augmentation-SpecAugment.ipynb
 tb_audio_eval.ipynb
+
+ARCHITECTURE_RESEARCH_GRADE.md
